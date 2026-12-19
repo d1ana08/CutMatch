@@ -1,0 +1,401 @@
+
+.dashboard {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  background: var(--background);
+}
+
+.sidebar {
+  background: var(--surface);
+  padding: 28px 20px;
+  border-right: 1px solid var(--border);
+}
+
+.subtitle {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.account {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 25px 0;
+  margin: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.account p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.avatar {
+  width: 65px;
+  height: 65px;
+  border-radius: 18px;
+  background: var(--active);
+  color: var(--primary);
+  font-size: 28px;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.menu a,
+.menu button {
+  padding: 14px;
+  border-radius: 9px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.menu a,
+.navButton {
+  background: var(--surface);
+  color: var(--muted);
+}
+
+.menu a:hover,
+.navButton:hover,
+.menu .active {
+  background: var(--active);
+  color: var(--primary);
+}
+
+.main {
+  min-width: 0;
+  padding: 35px;
+}
+
+.main > h2 {
+  margin-top: 10px;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 25px;
+  margin-top: 24px;
+}
+
+.panel > h3 {
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.panel p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 25px;
+}
+
+.stats article {
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+}
+
+.stats span {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.stats strong {
+  display: block;
+  font-size: 30px;
+  font-weight: 800;
+  margin-top: 12px;
+}
+
+.stats .amount {
+  font-size: 23px;
+  color: var(--primary);
+  overflow-wrap: anywhere;
+}
+
+.field,
+.form label,
+.filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.field select,
+.form input,
+.form textarea,
+.filters input,
+.filters select {
+  width: 100%;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid var(--border);
+  background: var(--background);
+  border-radius: 9px;
+  color: var(--text);
+  font: inherit;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 650px;
+}
+
+.form textarea {
+  resize: vertical;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: end;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 25px 0;
+  border-bottom: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.item h3 {
+  font-size: 19px;
+  font-weight: 700;
+  margin: 8px 0;
+}
+
+.item p {
+  margin-top: 5px;
+}
+
+.bookingActions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bookingActions button {
+  font-size: 12px;
+  padding: 12px;
+}
+
+.confirmed,
+.in_progress,
+.completed,
+.cancelled,
+.no_show,
+.unknown {
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.confirmed {
+  background: var(--info-bg);
+  color: var(--info);
+}
+
+.in_progress {
+  background: var(--warning-bg);
+  color: var(--warning);
+}
+
+.completed {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.cancelled,
+.no_show {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+.unknown {
+  background: var(--neutral-bg);
+  color: var(--neutral);
+}
+
+.week {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(140px, 1fr)
+  );
+  gap: 12px;
+}
+
+.workingDay,
+.dayOff {
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.workingDay {
+  background: var(--active);
+  color: var(--primary);
+}
+
+.dayOff {
+  background: var(--background);
+  color: var(--muted);
+}
+
+.workingDay p,
+.dayOff p {
+  margin-top: 12px;
+}
+
+.price {
+  color: var(--primary);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.secondary {
+  background: var(--surface);
+  color: var(--primary);
+  border: 1px solid var(--border);
+}
+
+.secondary:hover {
+  background: var(--active);
+}
+
+.danger {
+  background: var(--surface);
+  color: var(--danger);
+  border: 1px solid var(--danger-border);
+}
+
+.danger:hover {
+  background: var(--danger-bg);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.message,
+.notice {
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.message {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.notice {
+  background: var(--warning-bg);
+  color: var(--warning);
+}
+
+.empty {
+  padding: 40px 20px;
+  text-align: center;
+  background: var(--background);
+  color: var(--muted);
+  border-radius: 12px;
+}
+
+@media (max-width: 1200px) {
+  .stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .main {
+    padding: 20px;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filters {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 450px) {
+  .stats article {
+    padding: 16px;
+  }
+
+  .bookingActions {
+    width: 100%;
+  }
+
+  .stats .amount {
+    font-size: 18px;
+  }
+}
+
+/* Retain role-specific menu actions in the shared visual language. */
+.sidebar { border-right: 1px solid var(--border); }
+.main { min-width: 0; }
+@media (min-width: 901px) { .sidebar { align-self: start; position: sticky; top: 0; max-height: 100dvh; overflow-y: auto; min-height: calc(100dvh - 73px); } }
+@media (max-width: 900px) { .main { padding: 20px 16px; } }

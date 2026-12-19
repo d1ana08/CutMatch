@@ -1,0 +1,118 @@
+
+.layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: start;
+  gap: 28px;
+  margin-top: 30px;
+}
+
+.panel {
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.panel h2 {
+  margin: 0;
+}
+
+.panel p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.panel label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.panel input,
+.panel select {
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  font: inherit;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  background: var(--active);
+  color: var(--primary);
+  font-size: 48px;
+  font-weight: 800;
+  border-radius: 24px;
+  display: grid;
+  place-items: center;
+}
+
+.service {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.service > strong {
+  color: var(--primary);
+}
+
+.times {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(78px, 1fr)
+  );
+  gap: 8px;
+}
+
+.time {
+  padding: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--primary);
+}
+
+.time:hover {
+  background: var(--active);
+}
+
+.activeTime {
+  padding: 12px;
+  background: var(--primary-fill, var(--primary));
+  color: var(--primary-text);
+}
+
+.total {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  background: var(--background);
+  padding: 18px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    padding: 22px;
+  }
+}

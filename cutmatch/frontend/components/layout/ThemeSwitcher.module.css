@@ -1,0 +1,160 @@
+.switcher {
+  position: relative;
+  z-index: 50;
+}
+
+.trigger {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 10px 13px;
+
+  color: var(--text);
+  background: var(--surface-secondary);
+
+  border: 1px solid var(--border);
+  border-radius: 10px;
+
+  cursor: pointer;
+  list-style: none;
+  white-space: nowrap;
+
+  font-size: 13px;
+
+  transition: 0.2s;
+}
+
+.trigger::-webkit-details-marker {
+  display: none;
+}
+
+.trigger:hover {
+  border-color: var(--primary);
+}
+
+.preview,
+.colors {
+  display: flex;
+  align-items: center;
+}
+
+.preview i,
+.colors i {
+  display: block;
+
+  width: 16px;
+  height: 16px;
+
+  border-radius: 50%;
+  border: 1px solid var(--border);
+}
+
+.preview i:first-child {
+  background: var(--background);
+}
+
+.preview i:last-child {
+  background: var(--primary-fill, var(--primary));
+  margin-left: -5px;
+}
+
+.colors i + i {
+  margin-left: -5px;
+}
+
+.arrow {
+  color: var(--muted);
+  transition: transform 0.2s;
+}
+
+.switcher[open] .arrow {
+  transform: rotate(180deg);
+}
+
+.switcher[open] .trigger {
+  border-color: var(--primary);
+  background: var(--active);
+}
+
+.dropdown {
+  position: absolute;
+
+  right: 0;
+  top: calc(100% + 10px);
+
+  width: 240px;
+  max-width: calc(100vw - 30px);
+
+  padding: 8px;
+
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+
+  box-shadow: 0 12px 40px var(--shadow);
+
+  animation: appear 0.18s ease;
+}
+
+.title {
+  padding: 8px 10px;
+  margin: 0;
+
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.option {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 11px 10px;
+  margin: 3px 0;
+
+  background: transparent;
+  color: var(--text);
+
+  border: 1px solid transparent;
+  border-radius: 8px;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  text-align: left;
+}
+
+.option:hover {
+  background: var(--surface-secondary);
+}
+
+.option.active {
+  background: var(--active);
+  border-color: var(--primary);
+}
+
+.check {
+  margin-left: auto;
+  color: var(--primary);
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dropdown {
+    animation: none;
+  }
+}

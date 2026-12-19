@@ -1,0 +1,49 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# Секретные ключи и пароли
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# База данных
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.sql
+*.dump
+
+# Frontend
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+
+# PyCharm и VS Code
+.idea/
+.vscode/
+
+# Резервные копии
+backups/
+*.zip
+
+# Django
+media/
+staticfiles/
+*.log
+
+# Celery
+celerybeat-schedule*
+
+# Windows и macOS
+Thumbs.db
+.DS_Store

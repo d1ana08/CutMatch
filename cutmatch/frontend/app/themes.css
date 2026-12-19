@@ -1,0 +1,81 @@
+/* Графит и бирюза */
+
+:root,
+html[data-theme="graphite"] {
+  color-scheme: dark;
+
+  --background: #151719;
+  --surface: #1e2225;
+  --surface-secondary: #252a2d;
+
+  --primary: #28ddd2;
+  --primary-fill: #28ddd2;
+  --primary-hover: #20c6bc;
+  --primary-text: #061817;
+
+  --text: #f5f6f6;
+  --muted: #a4afb2;
+  --border: #353c40;
+
+  --active: #173638;
+  --shadow: #080b0b80;
+}
+
+
+/* Чёрный, красный и белый */
+
+html[data-theme="red"] {
+  --background: #101010;
+  --surface: #191919;
+  --surface-secondary: #252525;
+
+  --primary: #ff676a;
+  --primary-fill: #c92c30;
+  --primary-hover: #b6252c;
+  --primary-text: #ffffff;
+
+  --text: #ffffff;
+  --muted: #bcbcbc;
+  --border: #3b3b3b;
+
+  --active: #381a1b;
+  --shadow: #00000080;
+}
+
+
+/* Коричневый, бежевый и золотой */
+
+html[data-theme="gold"] {
+  --background: #22170f;
+  --surface: #302218;
+  --surface-secondary: #3c2c20;
+
+  --primary: #d9ae65;
+  --primary-fill: #d9ae65;
+  --primary-hover: #c89c53;
+  --primary-text: #25170b;
+
+  --text: #f5e6cf;
+  --muted: #c6ad90;
+  --border: #5a4230;
+
+  --active: #4b3820;
+  --shadow: #08040088;
+}
+/* Status colors stay distinguishable in every theme. */
+:root {
+  --success: #7ce0b4;
+  --success-bg: #17362c;
+  --danger: #ffadb1;
+  --danger-bg: #3b2025;
+  --danger-border: #82434a;
+  --danger-solid: #b82c43;
+  --warning: #f5c975;
+  --warning-bg: #392b18;
+  --info: #a9cbff;
+  --info-bg: #20324a;
+  --neutral: #c5ccd0;
+  --neutral-bg: #303439;
+  --star: #e9bd6c;
+  --heart: #f68d9c;
+}

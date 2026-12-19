@@ -1,0 +1,155 @@
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px;
+  margin-top: 24px;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.panel h3 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.panel h4 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.current,
+.newBooking {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.current {
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.newBooking {
+  background: var(--active);
+  color: var(--primary);
+}
+
+.current span,
+.newBooking span {
+  font-size: 12px;
+}
+
+.current strong,
+.newBooking strong {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.field input {
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.field input:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.times {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(75px, 1fr)
+  );
+  gap: 10px;
+}
+
+.times button {
+  border-radius: 9px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.times .time {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--primary);
+}
+
+.times .time:hover {
+  background: var(--active);
+}
+
+.times .selected {
+  background: var(--primary-fill, var(--primary));
+  border: 1px solid var(--primary);
+  color: var(--primary-text);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.secondary {
+  background: var(--surface);
+  color: var(--primary);
+  border: 1px solid var(--border);
+}
+
+.secondary:hover {
+  background: var(--active);
+}
+
+.empty {
+  padding: 20px;
+  border-radius: 10px;
+  background: var(--surface);
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.notice {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.panel button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 500px) {
+
+  .panel {
+    padding: 16px;
+  }
+
+  .actions button {
+    width: 100%;
+  }
+
+}
